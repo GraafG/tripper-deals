@@ -19419,5 +19419,33 @@
     ],
     "image_url": "https://images.tripper.nl/ticket-circusconcert-wintercircus-pallasso-korting/47ae0f.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": null
+  },
+  "https://www.tripper.nl/deal/entreeticket-magie-van-de-winter-appeltern-korting": {
+    "lat": 51.83518,
+    "lng": 5.601866,
+    "address": "Bloemenpark Appeltern, Walstraat  2A, Appeltern",
+    "locations": [
+      {
+        "lat": 51.83518,
+        "lng": 5.601866,
+        "address": "Bloemenpark Appeltern, Walstraat  2A, Appeltern"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/entreeticket-magie-van-de-winter-appeltern-korting/ca61dd.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
+  },
+  "https://www.tripper.nl/deal/entree-zwembad-schaatsbaan-sportpark-glanerbrook-korting": {
+    "lat": 50.966323033048575,
+    "lng": 5.833643177450521,
+    "address": "Optisport Glanerbrook, Kummenaedestraat 45, Geleen",
+    "locations": [
+      {
+        "lat": 50.966323033048575,
+        "lng": 5.833643177450521,
+        "address": "Optisport Glanerbrook, Kummenaedestraat 45, Geleen"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/entree-zwembad-schaatsbaan-sportpark-glanerbrook-korting/071179.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
   }
 }
