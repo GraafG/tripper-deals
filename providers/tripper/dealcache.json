@@ -19587,5 +19587,19 @@
     ],
     "image_url": "https://images.tripper.nl/tickets-schaatsen-avonturenpark-de-bergen-wanroij-korting/c55b6d.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": 51
+  },
+  "https://www.tripper.nl/deal/entreeticket-world-chase-tag-live-in-rotterdam-korting": {
+    "lat": 51.89424559792334,
+    "lng": 4.526644757402288,
+    "address": "Topsportcentrum Rotterdam, Van Zandvlietplein 20, Rotterdam",
+    "locations": [
+      {
+        "lat": 51.89424559792334,
+        "lng": 4.526644757402288,
+        "address": "Topsportcentrum Rotterdam, Van Zandvlietplein 20, Rotterdam"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/entreeticket-world-chase-tag-live-in-rotterdam-korting/14ead4.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
   }
 }
