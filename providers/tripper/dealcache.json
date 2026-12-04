@@ -19601,5 +19601,91 @@
     ],
     "image_url": "https://images.tripper.nl/entreeticket-world-chase-tag-live-in-rotterdam-korting/14ead4.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": null
+  },
+  "https://www.tripper.nl/deal/toppers-in-concert-2027-tickets-korting": {
+    "lat": 52.311981,
+    "lng": 4.94639,
+    "address": "Johan Cruijff ArenA, Johan Cruijff Boulevard 1, Amsterdam",
+    "locations": [
+      {
+        "lat": 52.311981,
+        "lng": 4.94639,
+        "address": "Johan Cruijff ArenA, Johan Cruijff Boulevard 1, Amsterdam"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/toppers-in-concert-2027-tickets-korting/4de206.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": 13
+  },
+  "https://www.tripper.nl/deal/4-daagse-treinreis-praag-greencity-trip-korting": {
+    "lat": 52.37843352551041,
+    "lng": 4.900190181453062,
+    "address": "Amsterdam Centraal, Stationsplein 15, Amsterdam",
+    "locations": [
+      {
+        "lat": 52.37843352551041,
+        "lng": 4.900190181453062,
+        "address": "Amsterdam Centraal, Stationsplein 15, Amsterdam"
+      },
+      {
+        "lat": 52.15366420831683,
+        "lng": 5.371192438776911,
+        "address": "Amersfoort Centraal, Stationsplein 41, Amersfoort"
+      },
+      {
+        "lat": 52.25707729800168,
+        "lng": 6.160644840970154,
+        "address": "Station Deventer, Stationsplein 5, Deventer"
+      },
+      {
+        "lat": 51.54007002599004,
+        "lng": 4.4587181684191854,
+        "address": "Roosendaal, Stationsplein 1A, Roosendaal"
+      },
+      {
+        "lat": 51.2172,
+        "lng": 4.421101,
+        "address": "Antwerpen-Centraal, Koningin Astridplein 27, Antwerpen"
+      },
+      {
+        "lat": 50.837156,
+        "lng": 4.335775,
+        "address": "Brussel-Zuid, Fonsnylaan 47, Brussel"
+      },
+      {
+        "lat": 51.923952749033226,
+        "lng": 4.469906809855723,
+        "address": "Rotterdam Centraal, Stationsplein 1, Rotterdam"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/meerdaagse-trein-reis-praag-korting/f0aacc.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
+  },
+  "https://www.tripper.nl/deal/ticket-voor-fiets-wandelbeurs-korting": {
+    "lat": 52.08778,
+    "lng": 5.10684,
+    "address": "Jaarbeurs Utrecht, Jaarbeursplein, Utrecht",
+    "locations": [
+      {
+        "lat": 52.08778,
+        "lng": 5.10684,
+        "address": "Jaarbeurs Utrecht, Jaarbeursplein, Utrecht"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/ticket-voor-fiets-wandelbeurs-korting/2c0ee1.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
+  },
+  "https://www.tripper.nl/deal/early-entry-ticket-winter-garden-festival-korting": {
+    "lat": 52.32940498529959,
+    "lng": 4.669690229758474,
+    "address": "Winter Garden Festival, Paviljoenlaan 1, Hoofddorp",
+    "locations": [
+      {
+        "lat": 52.32940498529959,
+        "lng": 4.669690229758474,
+        "address": "Winter Garden Festival, Paviljoenlaan 1, Hoofddorp"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/early-entry-ticket-winter-garden-festival-korting/b3ba11.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
   }
 }
