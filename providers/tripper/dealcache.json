@@ -19687,5 +19687,52 @@
     ],
     "image_url": "https://images.tripper.nl/early-entry-ticket-winter-garden-festival-korting/b3ba11.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": null
+  },
+  "https://www.tripper.nl/deal/waardebon-wintersportvakantie-summit-travel-korting": {
+    "lat": 46.26906,
+    "lng": 6.83642,
+    "address": "Résidence CGH Les Chalets d'Angèle, Route de la Béchigne 1003, Châtel",
+    "locations": [
+      {
+        "lat": 46.26906,
+        "lng": 6.83642,
+        "address": "Résidence CGH Les Chalets d'Angèle, Route de la Béchigne 1003, Châtel"
+      },
+      {
+        "lat": 45.00568,
+        "lng": 6.12043,
+        "address": "Résidence MMV Les Clarines, Rue du Rouchas 13, Les Deux Alpes"
+      },
+      {
+        "lat": 45.28527,
+        "lng": 6.87846,
+        "address": "Résidence CGH Les Chalets de Flambeau, Le Plan des Champs, Val Cenis (Lanslebourg-Mont-Cenis)"
+      },
+      {
+        "lat": 47.38987,
+        "lng": 12.6254,
+        "address": "Pension Riedlsperger, Glemmtaler Landesstraße 289, Saalbach"
+      },
+      {
+        "lat": 47.332441,
+        "lng": 13.297561,
+        "address": "Haus Hubertus by Wagrainerhof, Markt 35, Wagrain"
+      },
+      {
+        "lat": 47.518896851070004,
+        "lng": 12.289416386508945,
+        "address": "Chalet Gamper, Steinerner Tisch 31, Ellmau"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/waardebon-wintersportvakantie-summit-travel-korting/4f94ae.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
+  },
+  "https://www.tripper.nl/deal/brons-ticket-f1-grand-prix-belgie-korting": {
+    "lat": null,
+    "lng": null,
+    "address": "",
+    "locations": [],
+    "image_url": "https://images.tripper.nl/brons-ticket-f1-grand-prix-belgie-korting/80c3bb.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
   }
 }
