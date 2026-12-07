@@ -19734,5 +19734,33 @@
     "locations": [],
     "image_url": "https://images.tripper.nl/brons-ticket-f1-grand-prix-belgie-korting/80c3bb.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": null
+  },
+  "https://www.tripper.nl/deal/tickets-cherry-blossom-food-light-festival-amsterdam-korting": {
+    "lat": 52.378098279324114,
+    "lng": 4.864029213407637,
+    "address": "Centrale Markthal, Centrale Groothandelsmarkt 170, Amsterdam",
+    "locations": [
+      {
+        "lat": 52.378098279324114,
+        "lng": 4.864029213407637,
+        "address": "Centrale Markthal, Centrale Groothandelsmarkt 170, Amsterdam"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/tickets-cherry-blossom-food-light-festival-amsterdam-korting/6ff611.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
+  },
+  "https://www.tripper.nl/deal/vip-day-pass-parkeerticket-batavia-stad-fashion-outlet-korting": {
+    "lat": 52.52297,
+    "lng": 5.44072,
+    "address": "Batavia Stad, Bataviaplein 60, Lelystad",
+    "locations": [
+      {
+        "lat": 52.52297,
+        "lng": 5.44072,
+        "address": "Batavia Stad, Bataviaplein 60, Lelystad"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/vip-day-pass-parkeerticket-batavia-stad-fashion-outlet-korting/5e4b60.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": 71
   }
 }
