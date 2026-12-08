@@ -19762,5 +19762,89 @@
     ],
     "image_url": "https://images.tripper.nl/vip-day-pass-parkeerticket-batavia-stad-fashion-outlet-korting/5e4b60.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": 71
+  },
+  "https://www.tripper.nl/deal/ticket-entree-deltapark-neeltje-jans-zeeland-korting": {
+    "lat": 51.63705,
+    "lng": 3.71195,
+    "address": "Deltapark Neeltje Jans, Faelweg  5, Vrouwenpolder",
+    "locations": [
+      {
+        "lat": 51.63705,
+        "lng": 3.71195,
+        "address": "Deltapark Neeltje Jans, Faelweg  5, Vrouwenpolder"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/ticket-entree-deltapark-neeltje-jans-zeeland-korting/65c2a5.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": 24
+  },
+  "https://www.tripper.nl/deal/hotel-zuiderduin-korting": {
+    "lat": 52.617807592074,
+    "lng": 4.6284969942635,
+    "address": "Hotel Zuiderduin, Zeeweg,52, Egmond aan Zee",
+    "locations": [
+      {
+        "lat": 52.617807592074,
+        "lng": 4.6284969942635,
+        "address": "Hotel Zuiderduin, Zeeweg,52, Egmond aan Zee"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/hotel-zuiderduin-korting/4979ad.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
+  },
+  "https://www.tripper.nl/deal/de-bonte-wever-korting": {
+    "lat": 52.984898,
+    "lng": 6.5419786,
+    "address": "De Bonte Wever, Stadsbroek,17, Assen",
+    "locations": [
+      {
+        "lat": 52.984898,
+        "lng": 6.5419786,
+        "address": "De Bonte Wever, Stadsbroek,17, Assen"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/a-2/3c03d0.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
+  },
+  "https://www.tripper.nl/deal/hotel-moxy-the-hague": {
+    "lat": 52.0788208,
+    "lng": 4.3189947,
+    "address": "Moxy The Hague, Wijnhaven,6, Den Haag",
+    "locations": [
+      {
+        "lat": 52.0788208,
+        "lng": 4.3189947,
+        "address": "Moxy The Hague, Wijnhaven,6, Den Haag"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/hotel-moxy-the-hague/1a49ee.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
+  },
+  "https://www.tripper.nl/deal/intercity-hotel-leiden-korting": {
+    "lat": 52.165595,
+    "lng": 4.4844429,
+    "address": "IntercityHotel Leiden, Ballonstraat ,6, Leiden",
+    "locations": [
+      {
+        "lat": 52.165595,
+        "lng": 4.4844429,
+        "address": "IntercityHotel Leiden, Ballonstraat ,6, Leiden"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/e-2/977c9f.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
+  },
+  "https://www.tripper.nl/deal/sunday-hotel-dusseldorf-city-nord-korting": {
+    "lat": 51.253872513903,
+    "lng": 6.7998012688109,
+    "address": "Sunday Hotel Düsseldorf City Nord, Nördlicher Zubringer,7, Düsseldorf",
+    "locations": [
+      {
+        "lat": 51.253872513903,
+        "lng": 6.7998012688109,
+        "address": "Sunday Hotel Düsseldorf City Nord, Nördlicher Zubringer,7, Düsseldorf"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/w/9b1e55.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
   }
 }
