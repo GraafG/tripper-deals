@@ -19846,5 +19846,32 @@
     ],
     "image_url": "https://images.tripper.nl/w/9b1e55.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": null
+  },
+  "https://www.tripper.nl/deal/dagentree-wellnessresorts-goes-roosendaal-korting": {
+    "lat": 51.51280185,
+    "lng": 3.88790248,
+    "address": "Vitae Wellnessresort Goes, Geldeloozepad 7-11, Goes",
+    "locations": [
+      {
+        "lat": 51.51280185,
+        "lng": 3.88790248,
+        "address": "Vitae Wellnessresort Goes, Geldeloozepad 7-11, Goes"
+      },
+      {
+        "lat": 51.53665476,
+        "lng": 4.43383093,
+        "address": "Vitae Wellnessresort Roosendaal, De Stok 6, Roosendaal"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/tickets-vitae-wellnessresort-roosendaal-korting/fac7a3.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": 20
+  },
+  "https://www.tripper.nl/deal/mudmasky-self-care-gift-set-korting": {
+    "lat": null,
+    "lng": null,
+    "address": "",
+    "locations": [],
+    "image_url": "https://images.tripper.nl/mudmasky-self-care-gift-set-korting/6c1535.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
   }
 }
