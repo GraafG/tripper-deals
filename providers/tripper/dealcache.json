@@ -19873,5 +19873,55 @@
     "locations": [],
     "image_url": "https://images.tripper.nl/mudmasky-self-care-gift-set-korting/6c1535.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": null
+  },
+  "https://www.tripper.nl/deal/winter-fundays-duinrell-korting": {
+    "lat": 52.146628,
+    "lng": 4.384499,
+    "address": "Duinrell, Duinrell  1, Wassenaar",
+    "locations": [
+      {
+        "lat": 52.146628,
+        "lng": 4.384499,
+        "address": "Duinrell, Duinrell  1, Wassenaar"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/winter-fundays-duinrell-korting/4e2091.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": 124
+  },
+  "https://www.tripper.nl/deal/entree-ticket-warme-winteravonden-dierenpark-amersfoort-korting": {
+    "lat": null,
+    "lng": null,
+    "address": "",
+    "locations": [],
+    "image_url": "https://images.tripper.nl/entree-ticket-dierenpark-amersfoort-korting-2/5e963f.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": 193
+  },
+  "https://www.tripper.nl/deal/ticket-night-of-the-dinolights-landgoed-tenaxx-korting": {
+    "lat": 53.077332,
+    "lng": 7.02136,
+    "address": "Landgoed Tenaxx, Borgesiusweg 1, Wedde",
+    "locations": [
+      {
+        "lat": 53.077332,
+        "lng": 7.02136,
+        "address": "Landgoed Tenaxx, Borgesiusweg 1, Wedde"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/ticket-night-of-the-dinolights-landgoed-tenaxx-korting/0f3624.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
+  },
+  "https://www.tripper.nl/deal/ticket-japanfest-expo-houten-korting": {
+    "lat": 52.03834,
+    "lng": 5.14142,
+    "address": "Expo Houten, Meidoornkade 24, Houten",
+    "locations": [
+      {
+        "lat": 52.03834,
+        "lng": 5.14142,
+        "address": "Expo Houten, Meidoornkade 24, Houten"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/ticket-japanfest-expo-houten-korting/1008b9.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": 34
   }
 }
