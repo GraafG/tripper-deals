@@ -19923,5 +19923,61 @@
     ],
     "image_url": "https://images.tripper.nl/ticket-japanfest-expo-houten-korting/1008b9.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": 34
+  },
+  "https://www.tripper.nl/deal/verblijf-lake-resort-beekse-bergen-korting": {
+    "lat": 51.5282682,
+    "lng": 5.12470029,
+    "address": "Lake Resort Beekse Bergen, Beekse Bergen 1, Hilvarenbeek",
+    "locations": [
+      {
+        "lat": 51.5282682,
+        "lng": 5.12470029,
+        "address": "Lake Resort Beekse Bergen, Beekse Bergen 1, Hilvarenbeek"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/verblijf-lake-resort-beekse-bergen-korting/279030.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": 5
+  },
+  "https://www.tripper.nl/deal/spark-by-hilton-essen-city-centre-korting": {
+    "lat": 51.452039975567,
+    "lng": 7.01029681115,
+    "address": "Spark by Hilton Essen City Centre, Hachestrasse,10, Essen",
+    "locations": [
+      {
+        "lat": 51.452039975567,
+        "lng": 7.01029681115,
+        "address": "Spark by Hilton Essen City Centre, Hachestrasse,10, Essen"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/spark-by-hilton-essen-city-centre-korting/68a81d.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
+  },
+  "https://www.tripper.nl/deal/ticket-attractiepark-bobbejaanland-wintert-belgie-korting": {
+    "lat": 51.20159,
+    "lng": 4.90737,
+    "address": "Bobbejaanland, Olensteenweg 45, Kasterlee",
+    "locations": [
+      {
+        "lat": 51.20159,
+        "lng": 4.90737,
+        "address": "Bobbejaanland, Olensteenweg 45, Kasterlee"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/ticket-attractiepark-bobbejaanland-wintert-belgie-korting/16ad84.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": 61
+  },
+  "https://www.tripper.nl/deal/ticket-duinrell-korting": {
+    "lat": 52.146628,
+    "lng": 4.384499,
+    "address": "Duinrell, Duinrell  1, Wassenaar",
+    "locations": [
+      {
+        "lat": 52.146628,
+        "lng": 4.384499,
+        "address": "Duinrell, Duinrell  1, Wassenaar"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/ticket-duinrell-korting/ae12c3.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": 124
   }
 }
