@@ -20021,5 +20021,19 @@
     ],
     "image_url": "https://images.tripper.nl/ticket-sprookjeshof-onbeperkt-pannenkoeken/933fc3.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": 92
+  },
+  "https://www.tripper.nl/deal/ticket-bruges-christmas-festival-boudewijn-seapark-korting": {
+    "lat": 51.183264,
+    "lng": 3.213837,
+    "address": "Boudewijn Seapark, Alfons de Baeckestraat 12, Brugge",
+    "locations": [
+      {
+        "lat": 51.183264,
+        "lng": 3.213837,
+        "address": "Boudewijn Seapark, Alfons de Baeckestraat 12, Brugge"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/entreeticket-bruges-christmas-festival-bij-boudewijn-seapark/1c1398.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": 38
   }
 }
