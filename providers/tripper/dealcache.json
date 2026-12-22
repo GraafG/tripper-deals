@@ -20217,5 +20217,19 @@
     ],
     "image_url": "https://images.tripper.nl/ticket-de-nieuwe-kerk-queer-amsterdam-korting/6883ad.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": null
+  },
+  "https://www.tripper.nl/deal/ticket-wibi-soerjadi-concertgebouw-amsterdam-korting": {
+    "lat": 52.35647568202197,
+    "lng": 4.879051055871356,
+    "address": "Het Concertgebouw Amsterdam, Concertgebouwplein 10, Amsterdam",
+    "locations": [
+      {
+        "lat": 52.35647568202197,
+        "lng": 4.879051055871356,
+        "address": "Het Concertgebouw Amsterdam, Concertgebouwplein 10, Amsterdam"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/ticket-wibi-soerjadi-concertgebouw-amsterdam-korting/eec687.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
   }
 }
