@@ -20231,5 +20231,19 @@
     ],
     "image_url": "https://images.tripper.nl/ticket-wibi-soerjadi-concertgebouw-amsterdam-korting/eec687.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": null
+  },
+  "https://www.tripper.nl/deal/ticket-gi-ga-gantische-kerstshow-korting": {
+    "lat": 51.88355642,
+    "lng": 4.4871261,
+    "address": "Ahoy Rotterdam, Ahoyweg 10, Rotterdam",
+    "locations": [
+      {
+        "lat": 51.88355642,
+        "lng": 4.4871261,
+        "address": "Ahoy Rotterdam, Ahoyweg 10, Rotterdam"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/ticket-gi-ga-gantische-kerstshow-korting/e5ed23.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
   }
 }
