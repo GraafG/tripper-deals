@@ -20245,5 +20245,33 @@
     ],
     "image_url": "https://images.tripper.nl/ticket-gi-ga-gantische-kerstshow-korting/e5ed23.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": null
+  },
+  "https://www.tripper.nl/deal/ticket-het-amsterdamse-winterparadijs-entree-korting": {
+    "lat": 52.3417,
+    "lng": 4.88855,
+    "address": "RAI Amsterdam, Europaplein 24, Amsterdam",
+    "locations": [
+      {
+        "lat": 52.3417,
+        "lng": 4.88855,
+        "address": "RAI Amsterdam, Europaplein 24, Amsterdam"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/ticket-het-amsterdamse-winterparadijs-entree-korting/284f56.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": 21
+  },
+  "https://www.tripper.nl/deal/rondvaart-amsterdam-light-festival-ticket-korting": {
+    "lat": 52.37861,
+    "lng": 4.89886,
+    "address": "Amsterdam Light Festival Opstapplaats, Stationsplein 36, Amsterdam",
+    "locations": [
+      {
+        "lat": 52.37861,
+        "lng": 4.89886,
+        "address": "Amsterdam Light Festival Opstapplaats, Stationsplein 36, Amsterdam"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/rondvaart-amsterdam-light-festival-ticket-korting/953c69.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
   }
 }
