@@ -20273,5 +20273,19 @@
     ],
     "image_url": "https://images.tripper.nl/rondvaart-amsterdam-light-festival-ticket-korting/953c69.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": null
+  },
+  "https://www.tripper.nl/deal/entreeticket-kever-winterfestijn-korting": {
+    "lat": 51.71230930768498,
+    "lng": 5.418197315374437,
+    "address": "Autotron Rosmalen, Graafsebaan 133, Rosmalen",
+    "locations": [
+      {
+        "lat": 51.71230930768498,
+        "lng": 5.418197315374437,
+        "address": "Autotron Rosmalen, Graafsebaan 133, Rosmalen"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/entreeticket-kever-winterfestijn-korting/b313c9.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
   }
 }
