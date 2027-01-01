@@ -20287,5 +20287,47 @@
     ],
     "image_url": "https://images.tripper.nl/entreeticket-kever-winterfestijn-korting/b313c9.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": null
+  },
+  "https://www.tripper.nl/deal/wildlands-adventure-zoo-tickets-korting": {
+    "lat": 52.78227271,
+    "lng": 6.89104403,
+    "address": "WILDLANDS, Raadhuisplein 99, Emmen",
+    "locations": [
+      {
+        "lat": 52.78227271,
+        "lng": 6.89104403,
+        "address": "WILDLANDS, Raadhuisplein 99, Emmen"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/wildlands-adventure-zoo-tickets-korting/4ff47b.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": 51
+  },
+  "https://www.tripper.nl/deal/ticket-dierenpark-hoenderdaell-korting": {
+    "lat": 52.866191314163515,
+    "lng": 4.850184570956778,
+    "address": "Dierenpark Hoenderdaell, van Ewijckskade 1, Anna Paulowna",
+    "locations": [
+      {
+        "lat": 52.866191314163515,
+        "lng": 4.850184570956778,
+        "address": "Dierenpark Hoenderdaell, van Ewijckskade 1, Anna Paulowna"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/ticket-dierenpark-hoenderdaell-korting/4a0d79.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
+  },
+  "https://www.tripper.nl/deal/bowlen-dock-fun-event-center-korting": {
+    "lat": 51.45692288,
+    "lng": 3.58598056,
+    "address": "DOCK Fun & Event Center, Gildeweg 10, Vlissingen",
+    "locations": [
+      {
+        "lat": 51.45692288,
+        "lng": 3.58598056,
+        "address": "DOCK Fun & Event Center, Gildeweg 10, Vlissingen"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/bowlen-dock-fun-event-center-korting/c47d01.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": null
   }
 }
