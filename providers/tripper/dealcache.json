@@ -20329,5 +20329,19 @@
     ],
     "image_url": "https://images.tripper.nl/bowlen-dock-fun-event-center-korting/c47d01.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
     "review_count": null
+  },
+  "https://www.tripper.nl/deal/kidzcity-ticket-utrecht-korting": {
+    "lat": 52.10474,
+    "lng": 5.08496,
+    "address": "KidZcity, Vlampijpstraat  79, Utrecht",
+    "locations": [
+      {
+        "lat": 52.10474,
+        "lng": 5.08496,
+        "address": "KidZcity, Vlampijpstraat  79, Utrecht"
+      }
+    ],
+    "image_url": "https://images.tripper.nl/entreetickets-utrecht-kidzcity-korting/7fceb4.jpg?auto=format&auto=enhance&fit=crop&w=600&h=315",
+    "review_count": 364
   }
 }
